@@ -64,13 +64,13 @@ spring.jpa.hibernate.ddl-auto=update
 
 ```bash
 # Clone o repositório
-git clone https://github.com/FlavioEugenio/Projeto-financeiro---backend-.git
+git clone https://github.com/FlavioEugenio/Finance-Control-Api.git
 
 # Entre na pasta do projeto
-cd Projeto-financeiro---backend-
+cd Finance-Control-Api
 
 # Rode o projeto
-./mvnw spring:boot run
+./mvnw spring-boot:run
 ```
 
 A API estará disponível em: `http://localhost:8080`
